@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.vercel/
+.taste-skill/
+docs/
+source-assets/
+original-assets/
+*.log
+.DS_Store
+.env*
+!.env.example
